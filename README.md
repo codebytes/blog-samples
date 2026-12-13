@@ -12,6 +12,7 @@ Each subdirectory contains a self-contained sample with its own README, prerequi
 
 | Collection | Description |
 | --- | --- |
+| [aot-ready-nuget-library](aot-ready-nuget-library/) | A multi-targeted, Native AOT-compatible NuGet library in C# 15, with a test app that publishes against the packed package |
 | [aspire-cli](aspire-cli/) | .NET Aspire CLI series - building, deploying, and debugging distributed applications |
 | [aspire-field-notes](aspire-field-notes/) | Aspire 13.6 catalog, debugging, database REPL and terminal tapes, agent, state, and publish-only deployment walkthroughs |
 | [aspire-terminal-tape-lab](aspire-terminal-tape-lab/) | Standalone Aspire 13.6.4 Node terminal input/output and repeatable tape checks |
