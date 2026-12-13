@@ -1,0 +1,6 @@
+bin/
+obj/
+.packages/
+artifacts/**/*.nupkg
+artifacts/**/*.snupkg
+artifacts/scratch/
